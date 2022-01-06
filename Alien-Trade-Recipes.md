@@ -12,7 +12,7 @@ So, each recipe must either make infinite trades, or specify the number of trade
 |2|[[alien_trading_enchantedbook\|Alien-Trade-Recipes#alien_trading_enchantedbook]]|enchanted book from itemstacks|
 |3|[[alien_trading_enchanteditem\|Alien-Trade-Recipes#alien_trading_enchanteditem]]|enchanted item from itemstacks<br>can determine result item, enchant level range|
 |4|[[alien_trading_map\|Alien-Trade-Recipes#alien_trading_map]]|structure map from itemstacks<br>e.g.) Mansion, Monument|
-|5|[[alien_trading_potioneditem\|Alien-Trade-Recipes#alien_trading_potioneditem]]|using for tipped arrow|
+|5|[[alien_trading_potioneditem\|Alien-Trade-Recipes#alien_trading_potioneditem]]|using for tipped arrows, potions|
 |6|[[alien_trading_dyeditem\|Alien-Trade-Recipes#alien_trading_dyeditem]]|dyeable item from itemstacks<br>e.g.) Leather Armors|
 
 # Recipe Type Description
@@ -32,6 +32,10 @@ So, each recipe must either make infinite trades, or specify the number of trade
 
 
 ## alien_trading_itemstack
+
+### Description
+
+1. simplest, itemstacks from itemstacks
 
 ### Scheme
 
@@ -83,6 +87,11 @@ So, each recipe must either make infinite trades, or specify the number of trade
 ```
 
 ## alien_trading_enchantedbook
+
+### Description
+
+1. enchanted book from itemstacks
+1. enchantment is random
 
 ### Scheme
 
@@ -151,6 +160,11 @@ Scenario
 
 ## alien_trading_enchanteditem
 
+### Description
+
+1. enchanted item from itemstacks
+1. enchantment is random
+
 ### Scheme
 
 |order|key|description|
@@ -217,6 +231,12 @@ Scenario
 
 ## alien_trading_map
 
+### Description
+
+1. structure map from itemstacks
+1. Warning: Alien's trades be determine when entity spawned<br>
+So when entity spawn, if structure not exist in world, display as 'Unknown Map' at trade result
+
 ### Scheme
 
 |order|key|description|
@@ -273,4 +293,100 @@ Scenario
 
 ## alien_trading_potioneditem
 
+### Description
+
+1. using for tipped arrows, potions, splash potions. etc.
+1. can use other mods item what use Minecraft Potion API
+So when entity spawn, if structure not exist in world, display as 'Unknown Map' at trade result
+1. potion type is random
+
+### Scheme
+
+|order|key|description|
+|-|-|-|
+|1|type|boss_tools_giselle_addon:alien_trading_potioneditem|
+|2|costA|first itemstack for trade|
+|3|costB|secend itemstack for trade<br>mean 'no need' when empty|
+|4|result|result itemstack of trade<br>**can't be empty**<br>can declare NBT Tags|
+
+### 
+
+### Example 1
+
+```json
+{
+	"type": "boss_tools_giselle_addon:alien_trading_potioneditem",
+	"job": "minecraft:fletcher",
+	"level": 5,
+	"xp": 30,
+	"costA": {
+		"item": "minecraft:emerald",
+		"count": 2
+	},
+	"costB": {
+		"item": "minecraft:arrow",
+		"count": 5
+	},
+	"result": {
+		"item": "minecraft:tipped_arrow",
+		"count": 5
+	}
+}
+```
+
+### Example 2
+
+```json
+{
+	"type": "boss_tools_giselle_addon:alien_trading_potioneditem",
+	"job": "minecraft:cleric",
+	"level": 1,
+	"xp": 1,
+	"costA": {
+		"item": "minecraft:emerald"
+	},
+	"result": {
+		"item": "minecraft:splash_potion"
+	}
+}
+```
+
 ## alien_trading_dyeditem
+
+### Description
+
+1. dyeable item from itemstacks<br>e.g.) Leather Armors
+1. can use other mods item what use Minecraft IDyeableArmorItem API
+1. color is random
+1. maximum 2 colors using chance<br>if fail chance test, item will not dye
+
+### Scheme
+
+|order|key|description|
+|-|-|-|
+|1|type|boss_tools_giselle_addon:alien_trading_potioneditem|
+|2|costA|first itemstack for trade|
+|3|costB|secend itemstack for trade<br>mean 'no need' when empty|
+|4|result|result itemstack of trade<br>**can't be empty**<br>can declare NBT Tags|
+|5|chance1|chance of dye first color<br>when empty, will be 0.7 => 70%|
+|6|chance2|chance of dye second color<br>when empty, will be 0.8 => 80%|
+
+### 
+
+### Example 1
+
+```json
+{
+	"type": "boss_tools_giselle_addon:alien_trading_dyeditem",
+	"job": "minecraft:leatherworker",
+	"level": 1,
+	"xp": 1,
+	"costA": {
+		"item": "minecraft:emerald",
+		"count": 7
+	},
+	"result": {
+		"item": "minecraft:leather_chestplate"
+	}
+}
+```
