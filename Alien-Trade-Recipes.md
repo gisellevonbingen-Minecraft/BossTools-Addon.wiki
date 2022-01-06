@@ -11,7 +11,7 @@ So, each recipe must either make infinite trades, or specify the number of trade
 |1|[[alien_trading_itemstack\|Alien-Trade-Recipes#alien_trading_itemstack]]|simplest, itemstacks from itemstacks|
 |2|[[alien_trading_enchantedbook\|Alien-Trade-Recipes#alien_trading_enchantedbook]]|enchanted book from itemstacks|
 |3|[[alien_trading_enchanteditem\|Alien-Trade-Recipes#alien_trading_enchanteditem]]|enchanted item from itemstacks<br>can determine result item, enchant level range|
-|4|[[alien_trading_map\|Alien-Trade-Recipes#alien_trading_map]]|structure map from itemstacks<br>e.g.) Mansion or Monument|
+|4|[[alien_trading_map\|Alien-Trade-Recipes#alien_trading_map]]|structure map from itemstacks<br>e.g.) Mansion, Monument|
 |5|[[alien_trading_potioneditem\|Alien-Trade-Recipes#alien_trading_potioneditem]]|using for tipped arrow|
 |6|[[alien_trading_dyeditem\|Alien-Trade-Recipes#alien_trading_dyeditem]]|dyeable item from itemstacks<br>e.g.) Leather Armors|
 
@@ -89,7 +89,7 @@ So, each recipe must either make infinite trades, or specify the number of trade
 |order|key|description|
 |-|-|-|
 |1|type|boss_tools_giselle_addon:alien_trading_enchantedbook|
-|2|costA|first itemstack for trade<br>minecraft:emerald when empty<br>count will be base cost in trade|
+|2|costA|first itemstack for trade<br>count will be base cost in trade|
 |3|costB|secend itemstack for trade<br>mean 'no need' when empty|
 |4|costBaseLevelMultiplier|additional cost per level<br>if empty, will be 3|
 |5|costRangeBase|random additional cost range's start<br>if empty, will be 5|
@@ -155,8 +155,8 @@ Scenario
 
 |order|key|description|
 |-|-|-|
-|1|type|boss_tools_giselle_addon:alien_trading_enchantedbook|
-|2|costA|first itemstack for trade<br>minecraft:emerald when empty<br>count will be base cost in trade|
+|1|type|boss_tools_giselle_addon:alien_trading_enchanteditem|
+|2|costA|first itemstack for trade<br>count will be base cost in trade|
 |3|costB|secend itemstack for trade<br>mean 'no need' when empty|
 |4|levelBase|enchantments level base<br>if empty, will be 5|
 |5|levelRange|enchantments level range<br>if empty, will be 15|
@@ -164,7 +164,7 @@ Scenario
 |7|costRangeBase|random additional cost range's start<br>if empty, will be 0|
 |8|costRangeLevelMultiplier|random additional cost range's length per level<br>if empty, will be 0|
 
-### Example
+### Example 1
 
 ```json
 {
@@ -215,8 +215,61 @@ Scenario
 * CostB = not needed
 * Result = minecraft:iron_sword (Random Enchantments in level 19)
 
-
 ## alien_trading_map
+
+### Scheme
+
+|order|key|description|
+|-|-|-|
+|1|type|boss_tools_giselle_addon:alien_trading_map|
+|2|costA|first itemstack for trade|
+|3|costB|secend itemstack for trade<br>mean 'no need' when empty|
+|4|result#structureName|structure name<br>e.g.) Mansion, Monument, Stronghold|
+|5|result#mapDecorationType|target decoration in map gui<br>no meaning, just decoration|
+
+### Example 1
+
+```json
+{
+	"type": "boss_tools_giselle_addon:alien_trading_map",
+	"job": "minecraft:cartographer",
+	"level": 2,
+	"xp": 5,
+	"costA": {
+		"item": "minecraft:emerald",
+		"count": 12
+	},
+	"costB": {
+		"item": "minecraft:compass"
+	},
+	"result": {
+		"structureName": "monument",
+		"mapDecorationType": "monument"
+	}
+}
+```
+
+### Example 2
+
+```json
+{
+	"type": "boss_tools_giselle_addon:alien_trading_map",
+	"job": "minecraft:cartographer",
+	"level": 3,
+	"xp": 10,
+	"costA": {
+		"item": "minecraft:emerald",
+		"count": 12
+	},
+	"costB": {
+		"item": "minecraft:compass"
+	},
+	"result": {
+		"structureName": "mansion",
+		"mapDecorationType": "mansion"
+	}
+}
+```
 
 ## alien_trading_potioneditem
 
