@@ -4,6 +4,9 @@
 
 So, each recipe must either make infinite trades, or specify the number of trades per alien entity
 
+Some recipes result can random
+if you want specified result, use type 'alien_trading_itemstack' and declare NBT Tag
+
 # Recipe Type List
 
 |order|name|description|
