@@ -2,3 +2,4 @@ Just add good things in my think
 
 * 1.16.5 - https://github.com/gisellevonbingen/Minecraft-BossTools-Addon/tree/1.16.5
 * 1.18.1 - https://github.com/gisellevonbingen/Minecraft-BossTools-Addon/tree/1.18.1
+* 1.19.2 - https://github.com/gisellevonbingen/Minecraft-BossTools-Addon/tree/1.19.2
