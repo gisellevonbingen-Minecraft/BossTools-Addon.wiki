@@ -22,7 +22,7 @@ if you want specified result, use type 'alien_trading_itemstack' and declare NBT
 
 ## Common
 
-Scheme
+**Scheme**
 
 |order|key|description|
 |-|-|-|
@@ -36,11 +36,11 @@ Scheme
 
 ## 1. alien_trading_itemstack
 
-Description
+**Description**
 
 1. simplest, itemstacks from itemstacks
 
-Scheme
+**Scheme**
 
 |order|key|description|
 |-|-|-|
@@ -49,7 +49,7 @@ Scheme
 |3|costB|secend itemstack for trade<br>can be empty<br>it will mean 'no need'|
 |4|result|result itemstack of trade<br>**can't be empty**<br>can declare NBT Tags|
 
-Example 1
+**Example 1**
 
 ```json
 {
@@ -67,7 +67,7 @@ Example 1
 }
 ```
 
-Example 2
+**Example 2**
 
 ```json
 {
@@ -91,12 +91,12 @@ Example 2
 
 ## 2. alien_trading_enchantedbook
 
-Description
+**Description**
 
 1. enchanted book from itemstacks
 1. enchantment is random
 
-Scheme
+**Scheme**
 
 |order|key|description|
 |-|-|-|
@@ -108,7 +108,7 @@ Scheme
 |6|costRangeLevelMultiplier|random additional cost range's length per level<br>if empty, will be 10|
 |7|costTreasureOnlyMultiplier|multiple cost when enchantment is treasure only<br>e.g.) Mending, FrostWalker<br>if empty, will be 2|
 
-Example 1
+**Example 1**
 
 ```json
 {
@@ -127,7 +127,7 @@ Example 1
 }
 ```
 
-Cost Evaluate (Advanced)
+**Cost Evaluate (Advanced)**
 
 1. Alien select Enchantment type, level
 1. Create a temporary variable with name 'COST'
@@ -138,9 +138,9 @@ Cost Evaluate (Advanced)
 1. If type is treasure only, multiply costTreasureOnlyMultiplier to 'COST'
 1. finally, 'COST' will be 'costA's count when trade
 
-Cost Evaluate (Example)
+**Cost Evaluate (Example)**
 
-Precondition
+_Precondition_
 
 1. Enchantment = Unbreaking II
 1. costA = minecraft:emerald x 2
@@ -149,7 +149,7 @@ Precondition
 1. costRangeBase = 5
 1. costRangeLevelMultiplier = 10
 
-Scenario
+_Scenario_
 
 1. 'COST' is 2 (from emeraldx2)
 1. Add 6 to 'COST' (from II * 3)
@@ -163,12 +163,12 @@ Scenario
 
 ## 3. alien_trading_enchanteditem
 
-Description
+**Description**
 
 1. enchanted item from itemstacks
 1. enchantment is random
 
-Scheme
+**Scheme**
 
 |order|key|description|
 |-|-|-|
@@ -181,7 +181,7 @@ Scheme
 |7|costRangeBase|random additional cost range's start<br>if empty, will be 0|
 |8|costRangeLevelMultiplier|random additional cost range's length per level<br>if empty, will be 0|
 
-Example 1
+**Example 1**
 
 ```json
 {
@@ -200,7 +200,7 @@ Example 1
 }
 ```
 
-Cost Evaluate (Advanced)
+**Cost Evaluate (Advanced)**
 
 1. Select level in range<br>min = base, max = base + range<br>min ~ max(exclusive)
 1. 'COST' will be 'costA's count + (level * costBaseLevelMultiplier)
@@ -209,9 +209,9 @@ Cost Evaluate (Advanced)
 1. Add that value to 'COST'
 1. finally, 'COST' will be 'costA's count when trade
 
-Cost Evaluate (Example)
+**Cost Evaluate (Example)**
 
-Precondition
+_Precondition_
 
 1. selected level is 19
 1. costA = minecraft:emerald x 2
@@ -220,7 +220,7 @@ Precondition
 1. costRangeBase = 10
 1. costRangeLevelMultiplier = 1
 
-Scenario
+_Scenario_
 
 1. 'COST' is 2 (from emeraldx2)
 1. Add 19 to 'COST' (from 19 * 1, level * costBaseLevelMultiplier)
@@ -234,13 +234,13 @@ Scenario
 
 ## 4. alien_trading_map
 
-Description
+**Description**
 
 1. structure map from itemstacks
 1. Warning: Alien's trades be determine when entity spawned<br>
 So when entity spawn, if structure not exist in world, display as 'Unknown Map' at trade result
 
-Scheme
+**Scheme**
 
 |order|key|description|
 |-|-|-|
@@ -250,7 +250,7 @@ Scheme
 |4|result#structureName|structure name<br>e.g.) Mansion, Monument, Stronghold|
 |5|result#mapDecorationType|target decoration in map gui<br>no meaning, just decoration|
 
-Example 1
+**Example 1**
 
 ```json
 {
@@ -272,7 +272,7 @@ Example 1
 }
 ```
 
-Example 2
+**Example 2**
 
 ```json
 {
@@ -296,14 +296,14 @@ Example 2
 
 ## 5. alien_trading_potioneditem
 
-Description
+**Description**
 
 1. using for tipped arrows, potions, splash potions. etc.
 1. can use other mods item what use Minecraft Potion API
 So when entity spawn, if structure not exist in world, display as 'Unknown Map' at trade result
 1. potion type is random
 
-Scheme
+**Scheme**
 
 |order|key|description|
 |-|-|-|
@@ -312,7 +312,7 @@ Scheme
 |3|costB|secend itemstack for trade<br>mean 'no need' when empty|
 |4|result|result itemstack of trade<br>**can't be empty**<br>can declare NBT Tags|
 
-Example 1
+**Example 1**
 
 ```json
 {
@@ -335,7 +335,7 @@ Example 1
 }
 ```
 
-Example 2
+**Example 2**
 
 ```json
 {
@@ -354,14 +354,14 @@ Example 2
 
 ## 6. alien_trading_dyeditem
 
-Description
+**Description**
 
 1. dyeable item from itemstacks<br>e.g.) Leather Armors
 1. can use other mods item what use Minecraft IDyeableArmorItem API
 1. color is random
 1. maximum 2 colors using chance<br>if fail chance test, item will not dye
 
-Scheme
+**Scheme**
 
 |order|key|description|
 |-|-|-|
@@ -372,7 +372,7 @@ Scheme
 |5|chance1|chance of dye first color<br>when empty, will be 0.7 => 70%|
 |6|chance2|chance of dye second color<br>when empty, will be 0.8 => 80%|
 
-Example 1
+**Example 1**
 
 ```json
 {
