@@ -36,6 +36,7 @@ _JSON Scheme_
 |-|-|-|-|
 |1|output|IItemStack|output itemstack|
 |2|input|JSON Object|input data<br>include Ingredient|
+|3|cookTime|int|processing duration [ticks]|
 
 _Example_
 
@@ -58,7 +59,7 @@ _Method Scheme_
 |1|name|String|recipe's name|
 |2|output|IItemStack|output itemstack|
 |3|input|IIngredient|intput ingredient|
-|4|cookTime|int|cookTime<br>if empty, will be 200|
+|4|cookTime|int|processing duration [ticks]<br>if empty, will be 200|
 
 _Example_
 
