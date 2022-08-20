@@ -546,7 +546,7 @@ boss_tools_alien_trading.removeByJob("minecraft:fletcher");
 boss_tools_alien_trading.removeByJob(<profession:minecraft:cleric>);
 ```
 
-### 2. remoeByJobWithLevel
+### 2. removeByJobWithLevel
 
 Remove all trades matching job and level
 
