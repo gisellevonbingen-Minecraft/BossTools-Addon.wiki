@@ -5,15 +5,13 @@
 
 # Recipe Type List
 
-|name|
-|-|
-|[[1. Compressing\|CraftTweaker-Guide-(1.16.5)#1-compressig]]|
-|[[2. Fuel Refining\|CraftTweaker-Guide-(1.16.5)#2-fuel-refining]]|
-|[[3. Generating\|CraftTweaker-Guide-(1.16.5)#3-generating]]|
-|[[4. Oxygen Loader / Oxygen Bubble Distributor\|CraftTweaker-Guide-(1.16.5)#4-oxygen-loader--oxygen-bubble-distributor]]|
-|[[5. NASA Workbenching\|CraftTweaker-Guide-(1.16.5)#5-nasa-workbenching]]|
-|[[6. Space Station\|CraftTweaker-Guide-(1.16.5)#6-space-station]]|
-|[[7. Alien Trading\|CraftTweaker-Guide-(1.16.5)#7-alien-trading]]|
+1. [[Compressing\|CraftTweaker-Guide-(1.16.5)#1-compressig]]
+2. [[Fuel Refining\|CraftTweaker-Guide-(1.16.5)#2-fuel-refining]]
+3. [[Generating\|CraftTweaker-Guide-(1.16.5)#3-generating]]
+4. [[Oxygen Loader / Oxygen Bubble Distributor\|CraftTweaker-Guide-(1.16.5)#4-oxygen-loader--oxygen-bubble-distributor]]
+5. [[NASA Workbenching\|CraftTweaker-Guide-(1.16.5)#5-nasa-workbenching]]
+6. [[Space Station\|CraftTweaker-Guide-(1.16.5)#6-space-station]]
+7. [[Alien Trading\|CraftTweaker-Guide-(1.16.5)#7-alien-trading]]
 
 # Recipe Type Description
 
