@@ -1,8 +1,19 @@
 # Notice
 
-1.<<recipetype:XXX:YYY>>.removeRecipe(IItemStack) is not working
+1. \<recipetype:XXX:YYY\>.removeRecipe(IItemStack) is not working
+2. getRecipesByOutput is not working too
 
-# Supported Recipe Type List
+# Recipe Type List
+
+|name|
+|-|
+|[[1. Compressing\|CraftTweaker-Guide-(1.16.5)#1-compressig]]|
+|[[2. Fuel Refining\|CraftTweaker-Guide-(1.16.5)#2-fuel-refining]]|
+|[[3. Generating\|CraftTweaker-Guide-(1.16.5)#3-generating]]|
+|[[4. Oxygen Loader / Oxygen Bubble Distributor\|CraftTweaker-Guide-(1.16.5)#4-oxygen-loader--oxygen-bubble-distributor]]|
+|[[5. NASA Workbenching\|CraftTweaker-Guide-(1.16.5)#5-nasa-workbenching]]|
+|[[6. Space Station\|CraftTweaker-Guide-(1.16.5)#6-space-station]]|
+|[[7. Alien Trading\|CraftTweaker-Guide-(1.16.5)#7-alien-trading]]|
 
 # Recipe Type Description
 
@@ -512,3 +523,74 @@ _Example_
 ![image](https://user-images.githubusercontent.com/44163945/185745431-166bcd6a-60c5-48c3-9266-58a507724515.png)
 
 ![image](https://user-images.githubusercontent.com/44163945/185745435-ffd2a1dc-e421-443e-9dac-9165dc192c42.png)
+
+## 7. Alien Trading
+
+Change Alien's trade offer list
+
+**Methods**
+
+### 1. removeByJob
+
+Remove all trades in that job
+
+_Method Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|job|String or profession|alien job (a.k.a Profession)|
+
+_Example_
+
+```JS
+boss_tools_alien_trading.removeByJob("minecraft:fletcher");
+
+boss_tools_alien_trading.removeByJob(<profession:minecraft:cleric>);
+```
+
+### 2. remoeByJobWithLevel
+
+Remove all trades matching job and level
+
+_Method Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|job|String or profession|alien job (a.k.a Profession)|
+|2|level|int|removing level|
+
+_Example_
+
+```JS
+boss_tools_alien_trading.removeByJob("minecraft:fletcher");
+
+boss_tools_alien_trading.removeByJob(<profession:minecraft:cleric>);
+```
+### 3. addJSONRecipe
+
+_Method Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|name|String|recipe's name|
+|2|data|JSON Object|recipe's json data|
+
+
+_JSON Scheme_
+
+Pls, see this document https://github.com/gisellevonbingen/Minecraft-BossTools-Addon/wiki/Alien-Trade-Recipes
+
+_Example_
+
+```JS
+boss_tools_alien_trading.addJSONRecipe("alien_trading_test_1", {
+	"type": "boss_tools_giselle_addon:alien_trading_itemstack",
+	"job": "minecraft:fletcher",
+	"level": 1,
+	"xp": 1,
+	"costA": { "item": "minecraft:emerald" },
+	"result": { "item": "minecraft:arrow", "count": 16 }
+});
+```
+
+![image](https://user-images.githubusercontent.com/44163945/185746209-8795c849-a544-4d9d-a266-27aac9473dfc.png)
