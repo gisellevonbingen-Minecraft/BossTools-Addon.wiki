@@ -450,3 +450,65 @@ _Example 2_
 
 ![image](https://user-images.githubusercontent.com/44163945/185742990-07948fa7-5043-493f-9aa7-c63a3b48cdaa.png)
 
+## 6. Space Station
+
+Change Space Station craftion ingredients
+
+Space Station's recipe is always exist only one<br>
+So, please don't remove recipes,<br>
+If you want change recipe, just call 'setJSONReipe' or 'setRecipe'
+
+**Methods**
+
+### 1. setJSONRecipe
+
+_Method Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|data|JSON Object|recipe's json data|
+
+_JSON Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|ingradients|JSON ARRAY|array of Ingredient|
+
+_Example_
+
+```JS
+<recipetype:boss_tools_giselle_addon:space_station>.setJSONRecipe({
+	"ingredients": [
+		{ "ingredient": { "tag": "forge:gems/diamond" }, "count": 60 },
+		{ "ingredient": { "tag": "forge:ingots/steel" }, "count": 16 },
+		{ "ingredient": { "tag": "forge:plates/iron" } , "count": 12 },
+		{ "ingredient": { "tag": "forge:plates/desh" } , "count": 40 }
+	]
+});
+```
+
+![image](https://user-images.githubusercontent.com/44163945/185745096-303937f8-19f5-4bd9-ac74-3dd188136577.png)
+
+![image](https://user-images.githubusercontent.com/44163945/185745104-69999e5d-e4d3-4e15-9d87-447ea9d06e46.png)
+
+### 2. setRecipe
+
+_Method Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|input|Array of IIngredient<br>or IIngredientWithAmount<br>or MCTagWithAmount\<Item\><br>or MCTag\<Item\>|input item ingredients|
+
+_Example_
+
+```JS
+<recipetype:boss_tools_giselle_addon:space_station>.setRecipe([
+	<tag:items:forge:storage_blocks/iron> * 5, 
+	<item:minecraft:diamond_block> * 3, 
+	<item:boss_tools:nasa_workbench>
+]);
+```
+
+![image](https://user-images.githubusercontent.com/44163945/185745431-166bcd6a-60c5-48c3-9266-58a507724515.png)
+
+![image](https://user-images.githubusercontent.com/44163945/185745435-ffd2a1dc-e421-443e-9dac-9165dc192c42.png)
