@@ -763,7 +763,7 @@ _Method Scheme_
 |1|name|String|recipe's name|
 |2|output|IItemStack|output itemstack|
 |3|input|IIngredient|intput ingredient|
-|4|cookTime|int|processing duration [ticks]<br>if empty, will be 5|
+|4|cookTime|int|processing duration [ticks]<br>if empty, will be 50|
 
 _Example_
 
