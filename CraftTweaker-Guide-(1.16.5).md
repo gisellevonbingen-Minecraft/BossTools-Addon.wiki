@@ -560,9 +560,9 @@ _Method Scheme_
 _Example_
 
 ```JS
-boss_tools_alien_trading.removeByJob("minecraft:fletcher");
+boss_tools_alien_trading.removeByJobWithLevel("minecraft:fletcher", 1);
 
-boss_tools_alien_trading.removeByJob(<profession:minecraft:cleric>);
+boss_tools_alien_trading.removeByJobWithLevel(<profession:minecraft:cleric>, 2);
 ```
 ### 3. addJSONRecipe
 
