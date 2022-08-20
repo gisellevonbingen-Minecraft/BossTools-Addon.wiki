@@ -16,14 +16,14 @@ Uses at: Compressor, Advanced Compressor(Compressing Mode)
 
 Method Scheme
 
-|order|namme|type|description|
+|order|name|type|description|
 |-|-|-|-|
 |1|name|String|recipe's name|
 |2|data|JSON Object|recipe's json data|
 
 JSON Scheme
 
-|order|namme|type|description|
+|order|name|type|description|
 |-|-|-|-|
 |1|output|IItemStack|output itemstack|
 |2|input|JSON Object|input data<br>include Ingredient|
@@ -44,7 +44,7 @@ Example
 
 Method Scheme
 
-|order|namme|type|description|
+|order|name|type|description|
 |-|-|-|-|
 |1|name|String|recipe's name|
 |2|output|IItemStack|output itemstack|
@@ -73,14 +73,14 @@ Uses at: Fuel Refinery
 
 Method Scheme
 
-|order|namme|type|description|
+|order|name|type|description|
 |-|-|-|-|
 |1|name|String|recipe's name|
 |2|data|JSON Object|recipe's json data|
 
 JSON Scheme
 
-|order|namme|type|description|
+|order|name|type|description|
 |-|-|-|-|
 |1|output|JSON Object|output fluid (name or tag) with amount|
 |2|input|JSON Object|input fluid (name or tag) with amount|
@@ -107,7 +107,7 @@ Example
 
 Method Scheme
 
-|order|namme|type|description|
+|order|name|type|description|
 |-|-|-|-|
 |1|name|String|recipe's name|
 |2|output|IFluidStack|output fluidstack|
@@ -135,14 +135,14 @@ Uses at: Coal Generator
 
 Method Scheme
 
-|order|namme|type|description|
+|order|name|type|description|
 |-|-|-|-|
 |1|name|String|recipe's name|
 |2|data|JSON Object|recipe's json data|
 
 JSON Scheme
 
-|order|namme|type|description|
+|order|name|type|description|
 |-|-|-|-|
 |1|burnTime|Int|generating duration [ticks]|
 |2|input|JSON Object|input data<br>include Ingredient|
@@ -162,7 +162,7 @@ Example
 
 Method Scheme
 
-|order|namme|type|description|
+|order|name|type|description|
 |-|-|-|-|
 |1|name|String|recipe's name|
 |2|burnTime|Int|generating duration [ticks]|
@@ -170,7 +170,7 @@ Method Scheme
 
 JSON Scheme
 
-|order|namme|type|description|
+|order|name|type|description|
 |-|-|-|-|
 |1|output|IItemStack|output itemstack|
 |2|input|JSON Object|intput ingredient|
