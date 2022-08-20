@@ -166,14 +166,7 @@ Method Scheme
 |-|-|-|-|
 |1|name|String|recipe's name|
 |2|burnTime|int|generating duration [ticks]|
-|3|input|IIngredient|input data<br>include Ingredient|
-
-JSON Scheme
-
-|order|name|type|description|
-|-|-|-|-|
-|1|output|IItemStack|output itemstack|
-|2|input|JSON Object|intput ingredient|
+|3|input|IIngredient|input ingredient|
 
 Example
 
