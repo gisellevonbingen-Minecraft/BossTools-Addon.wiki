@@ -11,7 +11,7 @@ if you want specified result, use type 'alien_trading_itemstack' and declare NBT
 
 |name|description|
 |-|-|
-|[[1. alien_trading_itemstack\|Alien-Trade-Recipes#1.-alien_trading_itemstack]]|simplest, itemstacks from itemstacks|
+|[[1. alien_trading_itemstack\|Alien-Trade-Recipes#1-alien_trading_itemstack]]|simplest, itemstacks from itemstacks|
 |[[alien_trading_enchantedbook\|Alien-Trade-Recipes#alien_trading_enchantedbook]]|enchanted book from itemstacks|
 |[[alien_trading_enchanteditem\|Alien-Trade-Recipes#alien_trading_enchanteditem]]|enchanted item from itemstacks<br>can determine result item, enchant level range|
 |[[alien_trading_map\|Alien-Trade-Recipes#alien_trading_map]]|structure map from itemstacks<br>e.g.) Mansion, Monument|
