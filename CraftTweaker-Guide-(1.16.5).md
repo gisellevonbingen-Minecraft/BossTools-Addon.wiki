@@ -144,7 +144,7 @@ JSON Scheme
 
 |order|name|type|description|
 |-|-|-|-|
-|1|burnTime|Int|generating duration [ticks]|
+|1|burnTime|int|generating duration [ticks]|
 |2|input|JSON Object|input data<br>include Ingredient|
 
 Example
@@ -165,7 +165,7 @@ Method Scheme
 |order|name|type|description|
 |-|-|-|-|
 |1|name|String|recipe's name|
-|2|burnTime|Int|generating duration [ticks]|
+|2|burnTime|int|generating duration [ticks]|
 |3|input|IIngredient|input data<br>include Ingredient|
 
 JSON Scheme
