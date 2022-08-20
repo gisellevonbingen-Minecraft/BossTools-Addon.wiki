@@ -12,6 +12,8 @@
 5. [[NASA Workbenching\|CraftTweaker-Guide-(1.16.5)#5-nasa-workbenching]]
 6. [[Space Station\|CraftTweaker-Guide-(1.16.5)#6-space-station]]
 7. [[Alien Trading\|CraftTweaker-Guide-(1.16.5)#7-alien-trading]]
+8. [[Rolling\|CraftTweaker-Guide-(1.16.5)#8-rolling]]
+9. [[Extruding\|CraftTweaker-Guide-(1.16.5)#9-extruding]]
 
 # Recipe Type Description
 
@@ -64,9 +66,16 @@ _Method Scheme_
 _Example_
 
 ```JS
-<recipetype:boss_tools:compressing>.addRecipe("compressing_test_2", <item:mekanism:dust_charcoal>, <tag:items:forge:dusts/wood>);
+<recipetype:boss_tools:compressing>.addRecipe("compressing_test_2",
+	<item:mekanism:dust_charcoal>,
+	<tag:items:forge:dusts/wood>
+);
 
-<recipetype:boss_tools:compressing>.addRecipe("compressing_test_3", <item:boss_tools:compressed_steel>, <tag:items:forge:nuggets/steel>, 50);
+<recipetype:boss_tools:compressing>.addRecipe("compressing_test_3",
+	<item:boss_tools:compressed_steel>,
+	<tag:items:forge:nuggets/steel>,
+	50
+);
 ```
 
 ![image](https://user-images.githubusercontent.com/44163945/185735008-62d89ddf-5007-47d6-b929-9f9353676b77.png)
@@ -126,9 +135,15 @@ _Method Scheme_
 _Example_
 
 ```JS
-<recipetype:boss_tools:fuelrefining>.addRecipe("fuelrefining_test_2", <fluid:boss_tools:fuel> * 3, <fluid:minecraft:lava> * 5);
+<recipetype:boss_tools:fuelrefining>.addRecipe("fuelrefining_test_2",
+	<fluid:boss_tools:fuel> * 3,
+	<fluid:minecraft:lava> * 5
+);
 
-<recipetype:boss_tools:fuelrefining>.addRecipe("fuelrefining_test_3", <fluid:boss_tools:fuel> * 5, <tag:fluids:tconstruct:slime> * 3);
+<recipetype:boss_tools:fuelrefining>.addRecipe("fuelrefining_test_3",
+	<fluid:boss_tools:fuel> * 5,
+	<tag:fluids:tconstruct:slime> * 3
+);
 ```
 
 ![image](https://user-images.githubusercontent.com/44163945/185735902-cf30299e-328e-4d12-80db-1ddf9d2297fd.png)
@@ -181,9 +196,15 @@ _Method Scheme_
 _Example_
 
 ```JS
-<recipetype:boss_tools:generating>.addRecipe("generating_test_2", 19998, <item:tconstruct:blazing_blood_bucket>);
+<recipetype:boss_tools:generating>.addRecipe("generating_test_2",
+	19998,
+	item:tconstruct:blazing_blood_bucket>
+);
 
-<recipetype:boss_tools:generating>.addRecipe("generating_test_3", 25, <tag:items:forge:dusts/wood>);
+<recipetype:boss_tools:generating>.addRecipe("generating_test_3",
+	25,
+	<tag:items:forge:dusts/wood>
+);
 ```
 
 ![image](https://user-images.githubusercontent.com/44163945/185736517-ab1a813f-70fd-4db4-a1a7-d9640b1f955c.png)
@@ -247,9 +268,15 @@ _Method Scheme_
 _Example_
 
 ```JS
-<recipetype:boss_tools:oxygenloader>.addRecipe("oxygenloader_test_2", 100, <tag:fluids:forge:milk> * 5);
+<recipetype:boss_tools:oxygenloader>.addRecipe("oxygenloader_test_2",
+	100,
+	tag:fluids:forge:milk> * 5
+);
 
-<recipetype:boss_tools:oxygenbubbledistributor>.addRecipe("oxygenbubbledistributor_test_2", 80, <tag:fluids:forge:milk>);
+<recipetype:boss_tools:oxygenbubbledistributor>.addRecipe("oxygenbubbledistributor_test_2",
+	80,
+	<tag:fluids:forge:milk>
+);
 ```
 
 _Oxygen Loader_
@@ -289,10 +316,18 @@ set each recipe's output amount at once
 _Example_
 
 ```JS
-<recipetype:boss_tools:oxygenloader>.addRecipePair("oxygenpair_test_1", 5, <tag:fluids:forge:experience> * 2);
+<recipetype:boss_tools:oxygenloader>.addRecipePair("oxygenpair_test_1",
+	5,
+	<tag:fluids:forge:experience> * 2
+);
 
-// same with this
-// <recipetype:boss_tools:oxygenbubbledistributor>.addRecipePair("oxygenpair_test_2", 5, 20, <tag:fluids:forge:experience> * 2);
+/* same with this
+<recipetype:boss_tools:oxygenbubbledistributor>.addRecipePair("oxygenpair_test_2",
+	5,
+	20,
+	<tag:fluids:forge:experience> * 2
+);
+*/
 ```
 
 _Oxygen Loader_
@@ -436,10 +471,22 @@ _Method Scheme_
 _Example 1_
 
 ```JS
-<recipetype:boss_tools:workbenching>.addRecipe("workbenching_test_3", <item:minecraft:beetroot_soup>, {
-	<rocket_part:boss_tools:body> : [<item:minecraft:beetroot>, <item:minecraft:beetroot>, <item:minecraft:beetroot>, <item:minecraft:beetroot>, <item:minecraft:beetroot>, <item:minecraft:beetroot>],
-	<rocket_part:boss_tools:engine>: [<item:minecraft:bowl>]
-});
+<recipetype:boss_tools:workbenching>.addRecipe("workbenching_test_3",
+	<item:minecraft:beetroot_soup>,
+	{
+		<rocket_part:boss_tools:body> : [
+			<item:minecraft:beetroot>,
+			<item:minecraft:beetroot>,
+			<item:minecraft:beetroot>,
+			<item:minecraft:beetroot>,
+			<item:minecraft:beetroot>,
+			<item:minecraft:beetroot>
+		],
+		<rocket_part:boss_tools:engine>: [
+			<item:minecraft:bowl>
+		]
+	}
+);
 ```
 
 ![image](https://user-images.githubusercontent.com/44163945/185742986-851f1ed9-d695-4e20-9d60-7933e2b9121c.png)
@@ -447,15 +494,35 @@ _Example 1_
 _Example 2_
 
 ```JS
-
-<recipetype:boss_tools:workbenching>.addRecipe("workbenching_test_4", <item:boss_tools:rocket_t1>, {
-	<rocket_part:boss_tools:nose> : [<tag:items:forge:gems/diamond>],
-	<rocket_part:boss_tools:body> : [<item:minecraft:potato>, <item:minecraft:potato>, <item:minecraft:potato>, <item:minecraft:potato>, <item:minecraft:potato>, <item:minecraft:potato>],
-	<rocket_part:boss_tools:tank> : [<item:minecraft:baked_potato>, <item:minecraft:baked_potato>],
-	<rocket_part:boss_tools:fin_left> : [<item:boss_tools:rocket_fin>],
-	<rocket_part:boss_tools:fin_right>: [<item:boss_tools:rocket_fin>],
-	<rocket_part:boss_tools:engine> : [<item:minecraft:furnace>]
-});
+<recipetype:boss_tools:workbenching>.addRecipe("workbenching_test_4",
+	<item:boss_tools:rocket_t1>,
+	{
+		<rocket_part:boss_tools:nose> : [
+			<tag:items:forge:gems/diamond>
+		],
+		<rocket_part:boss_tools:body> : [
+			<item:minecraft:potato>,
+			<item:minecraft:potato>,
+			<item:minecraft:potato>,
+			<item:minecraft:potato>,
+			<item:minecraft:potato>,
+			<item:minecraft:potato>
+		],
+		<rocket_part:boss_tools:tank> : [
+			<item:minecraft:baked_potato>,
+			<item:minecraft:baked_potato>
+		],
+		<rocket_part:boss_tools:fin_left> : [
+			<item:boss_tools:rocket_fin>
+		],
+		<rocket_part:boss_tools:fin_right>: [
+			<item:boss_tools:rocket_fin>
+		],
+		<rocket_part:boss_tools:engine> : [
+			<item:minecraft:furnace>
+		]
+	}
+);
 ```
 
 ![image](https://user-images.githubusercontent.com/44163945/185742990-07948fa7-5043-493f-9aa7-c63a3b48cdaa.png)
@@ -593,3 +660,118 @@ boss_tools_alien_trading.addJSONRecipe("alien_trading_test_1", {
 ```
 
 ![image](https://user-images.githubusercontent.com/44163945/185746209-8795c849-a544-4d9d-a266-27aac9473dfc.png)
+
+## 8. Rolling
+
+Uses at: Advanced Compressor(Rolling Mode)
+
+**Methods**
+
+### 1. addJSONRecipe
+
+_Method Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|name|String|recipe's name|
+|2|data|JSON Object|recipe's json data|
+
+_JSON Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|output|IItemStack|output itemstack|
+|2|input|JSON Object|input data<br>include Ingredient|
+|3|cookTime|int|processing duration [ticks]|
+
+_Example_
+
+```JS
+<recipetype:boss_tools_giselle_addon:rolling>.addJSONRecipe("rolling_test_1", {
+	"output": { "item": "minecraft:oak_pressure_plate" },
+	"input": { "ingredient": { "item": "minecraft:oak_planks" } },
+	"cookTime": 200
+});
+```
+
+![image](https://user-images.githubusercontent.com/44163945/185756231-23a8c98f-0b66-4a87-ab17-165a872c9817.png)
+
+### 2. addRecipe
+
+_Method Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|name|String|recipe's name|
+|2|output|IItemStack|output itemstack|
+|3|input|IIngredient|intput ingredient|
+|4|cookTime|int|processing duration [ticks]<br>if empty, will be 200|
+
+_Example_
+
+```JS
+<recipetype:boss_tools_giselle_addon:rolling>.addRecipe("rolling_test_2",
+	<item:minecraft:stone_pressure_plate>,
+	<item:minecraft:stone>,
+	50
+);
+```
+
+![image](https://user-images.githubusercontent.com/44163945/185756255-661394a6-06ba-4781-b3c0-4ae8f4a06ecc.png)
+
+## 9. Extruding
+
+Uses at: Advanced Compressor(Extruding Mode)
+
+**Methods**
+
+### 1. addJSONRecipe
+
+_Method Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|name|String|recipe's name|
+|2|data|JSON Object|recipe's json data|
+
+_JSON Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|output|IItemStack|output itemstack|
+|2|input|JSON Object|input data<br>include Ingredient|
+|3|cookTime|int|processing duration [ticks]|
+
+_Example_
+
+```JS
+<recipetype:boss_tools_giselle_addon:extruding>.addJSONRecipe("extruding_test_1", {
+	"output": { "item": "minecraft:stick", count: 2 },
+	"input": { "ingredient": { "tag": "minecraft:planks" } },
+	"cookTime": 50
+});
+```
+
+![image](https://user-images.githubusercontent.com/44163945/185756615-4c83ec40-e2b1-4c41-abd0-6d3171bb70d6.png)
+
+### 2. addRecipe
+
+_Method Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|name|String|recipe's name|
+|2|output|IItemStack|output itemstack|
+|3|input|IIngredient|intput ingredient|
+|4|cookTime|int|processing duration [ticks]<br>if empty, will be 5|
+
+_Example_
+
+```JS
+<recipetype:boss_tools_giselle_addon:extruding>.addRecipe("extruding_test_2",
+	<item:minecraft:string> * 4,
+	<tag:items:minecraft:wool>
+);
+```
+
+![image](https://user-images.githubusercontent.com/44163945/185756837-3a8d62b0-f29e-4e4a-bdb7-028082153e8c.png)
