@@ -12,11 +12,11 @@ if you want specified result, use type 'alien_trading_itemstack' and declare NBT
 |name|description|
 |-|-|
 |[[1. alien_trading_itemstack\|Alien-Trade-Recipes#1-alien_trading_itemstack]]|simplest, itemstacks from itemstacks|
-|[[alien_trading_enchantedbook\|Alien-Trade-Recipes#alien_trading_enchantedbook]]|enchanted book from itemstacks|
-|[[alien_trading_enchanteditem\|Alien-Trade-Recipes#alien_trading_enchanteditem]]|enchanted item from itemstacks<br>can determine result item, enchant level range|
-|[[alien_trading_map\|Alien-Trade-Recipes#alien_trading_map]]|structure map from itemstacks<br>e.g.) Mansion, Monument|
-|[[alien_trading_potioneditem\|Alien-Trade-Recipes#alien_trading_potioneditem]]|using for tipped arrows, potions|
-|[[alien_trading_dyeditem\|Alien-Trade-Recipes#alien_trading_dyeditem]]|dyeable item from itemstacks<br>e.g.) Leather Armors|
+|[[2. alien_trading_enchantedbook\|Alien-Trade-Recipes#2-alien_trading_enchantedbook]]|enchanted book from itemstacks|
+|[[3. alien_trading_enchanteditem\|Alien-Trade-Recipes#3-alien_trading_enchanteditem]]|enchanted item from itemstacks<br>can determine result item, enchant level range|
+|[[4. alien_trading_map\|Alien-Trade-Recipes#4-alien_trading_map]]|structure map from itemstacks<br>e.g.) Mansion, Monument|
+|[[5. alien_trading_potioneditem\|Alien-Trade-Recipes#5-alien_trading_potioneditem]]|using for tipped arrows, potions|
+|[[6. alien_trading_dyeditem\|Alien-Trade-Recipes#6-alien_trading_dyeditem]]|dyeable item from itemstacks<br>e.g.) Leather Armors|
 
 # Recipe Type Description
 
@@ -89,7 +89,7 @@ if you want specified result, use type 'alien_trading_itemstack' and declare NBT
 }
 ```
 
-## alien_trading_enchantedbook
+## 2. alien_trading_enchantedbook
 
 ### Description
 
@@ -161,7 +161,7 @@ Scenario
 * CostB = minecraft:book
 * Result = minecraft:enchanted_book (Unbreaking II)
 
-## alien_trading_enchanteditem
+## 3. alien_trading_enchanteditem
 
 ### Description
 
@@ -232,7 +232,7 @@ Scenario
 * CostB = not needed
 * Result = minecraft:iron_sword (Random Enchantments in level 19)
 
-## alien_trading_map
+## 4. alien_trading_map
 
 ### Description
 
@@ -294,7 +294,7 @@ So when entity spawn, if structure not exist in world, display as 'Unknown Map' 
 }
 ```
 
-## alien_trading_potioneditem
+## 5. alien_trading_potioneditem
 
 ### Description
 
@@ -354,7 +354,7 @@ So when entity spawn, if structure not exist in world, display as 'Unknown Map' 
 }
 ```
 
-## alien_trading_dyeditem
+## 6. alien_trading_dyeditem
 
 ### Description
 
