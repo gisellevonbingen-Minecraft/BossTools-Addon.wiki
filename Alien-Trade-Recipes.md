@@ -9,14 +9,14 @@ if you want specified result, use type 'alien_trading_itemstack' and declare NBT
 
 # Recipe Type List
 
-|order|name|description|
-|-|-|-|
-|1|[[alien_trading_itemstack\|Alien-Trade-Recipes#alien_trading_itemstack]]|simplest, itemstacks from itemstacks|
-|2|[[alien_trading_enchantedbook\|Alien-Trade-Recipes#alien_trading_enchantedbook]]|enchanted book from itemstacks|
-|3|[[alien_trading_enchanteditem\|Alien-Trade-Recipes#alien_trading_enchanteditem]]|enchanted item from itemstacks<br>can determine result item, enchant level range|
-|4|[[alien_trading_map\|Alien-Trade-Recipes#alien_trading_map]]|structure map from itemstacks<br>e.g.) Mansion, Monument|
-|5|[[alien_trading_potioneditem\|Alien-Trade-Recipes#alien_trading_potioneditem]]|using for tipped arrows, potions|
-|6|[[alien_trading_dyeditem\|Alien-Trade-Recipes#alien_trading_dyeditem]]|dyeable item from itemstacks<br>e.g.) Leather Armors|
+|name|description|
+|-|-|
+|[[1. alien_trading_itemstack\|Alien-Trade-Recipes#alien_trading_itemstack]]|simplest, itemstacks from itemstacks|
+|[[alien_trading_enchantedbook\|Alien-Trade-Recipes#alien_trading_enchantedbook]]|enchanted book from itemstacks|
+|[[alien_trading_enchanteditem\|Alien-Trade-Recipes#alien_trading_enchanteditem]]|enchanted item from itemstacks<br>can determine result item, enchant level range|
+|[[alien_trading_map\|Alien-Trade-Recipes#alien_trading_map]]|structure map from itemstacks<br>e.g.) Mansion, Monument|
+|[[alien_trading_potioneditem\|Alien-Trade-Recipes#alien_trading_potioneditem]]|using for tipped arrows, potions|
+|[[alien_trading_dyeditem\|Alien-Trade-Recipes#alien_trading_dyeditem]]|dyeable item from itemstacks<br>e.g.) Leather Armors|
 
 # Recipe Type Description
 
@@ -34,7 +34,7 @@ if you want specified result, use type 'alien_trading_itemstack' and declare NBT
 |6|priceMultiplier|discount ratio<br>if empty, will be 0.05|
 
 
-## alien_trading_itemstack
+## 1. alien_trading_itemstack
 
 ### Description
 
