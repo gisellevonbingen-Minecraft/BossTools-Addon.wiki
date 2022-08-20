@@ -10,25 +10,25 @@
 
 Uses at: Compressor, Advanced Compressor(Compressing Mode)
 
-### Methods
+**Methods**
 
-#### 1. addJSONRecipe
+### 1. addJSONRecipe
 
-Method Scheme
+_Method Scheme_
 
 |order|name|type|description|
 |-|-|-|-|
 |1|name|String|recipe's name|
 |2|data|JSON Object|recipe's json data|
 
-JSON Scheme
+_JSON Scheme_
 
 |order|name|type|description|
 |-|-|-|-|
 |1|output|IItemStack|output itemstack|
 |2|input|JSON Object|input data<br>include Ingredient|
 
-Example
+_Example_
 
 ```JS
 <recipetype:boss_tools:compressing>.addJSONRecipe("compressing_test_1", {
@@ -40,9 +40,9 @@ Example
 
 ![image](https://user-images.githubusercontent.com/44163945/185734712-ebceebb4-48df-4241-b24e-70be3bd66405.png)
 
-#### 2. addRecipe
+### 2. addRecipe
 
-Method Scheme
+_Method Scheme_
 
 |order|name|type|description|
 |-|-|-|-|
@@ -51,7 +51,7 @@ Method Scheme
 |3|input|IIngredient|intput ingredient|
 |4|cookTime|int|cookTime<br>if empty, will be 200|
 
-Example
+_Example_
 
 ```JS
 <recipetype:boss_tools:compressing>.addRecipe("compressing_test_2", <item:mekanism:dust_charcoal>, <tag:items:forge:dusts/wood>);
@@ -67,25 +67,25 @@ Example
 
 Uses at: Fuel Refinery
 
-### Methods
+**Methods**
 
-#### 1. addJSONRecipe
+### 1. addJSONRecipe
 
-Method Scheme
+_Method Scheme_
 
 |order|name|type|description|
 |-|-|-|-|
 |1|name|String|recipe's name|
 |2|data|JSON Object|recipe's json data|
 
-JSON Scheme
+_JSON Scheme_
 
 |order|name|type|description|
 |-|-|-|-|
 |1|output|JSON Object|output fluid (name or tag) with amount|
 |2|input|JSON Object|input fluid (name or tag) with amount|
 
-Example
+_Example_
 
 ```JS
 <recipetype:boss_tools:fuelrefining>.addJSONRecipe("fuelrefining_test_1", {
@@ -103,17 +103,17 @@ Example
 
 ![image](https://user-images.githubusercontent.com/44163945/185735719-2ddd4cca-c19e-47c7-86e5-8368943aa724.png)
 
-#### 2. addRecipe
+### 2. addRecipe
 
-Method Scheme
+_Method Scheme_
 
 |order|name|type|description|
 |-|-|-|-|
 |1|name|String|recipe's name|
-|2|output|IFluidStack|output fluidstack|
-|3|input|IFluidStack<br>or CTFluidIngredient<br>or MCTag\<Fluid\><br>or MCTagWithAmount\<Fluid\>|intput fluid ingredient|
+|2|fluidOutput|IFluidStack|output fluidstack|
+|3|fluidInput|IFluidStack<br>or CTFluidIngredient<br>or MCTag\<Fluid\><br>or MCTagWithAmount\<Fluid\>|intput fluid ingredient|
 
-Example
+_Example_
 
 ```JS
 <recipetype:boss_tools:fuelrefining>.addRecipe("fuelrefining_test_2", <fluid:boss_tools:fuel> * 3, <fluid:minecraft:lava> * 5);
@@ -129,25 +129,25 @@ Example
 
 Uses at: Coal Generator
 
-### Methods
+**Methods**
 
-#### 1. addJSONRecipe
+### 1. addJSONRecipe
 
-Method Scheme
+_Method Scheme_
 
 |order|name|type|description|
 |-|-|-|-|
 |1|name|String|recipe's name|
 |2|data|JSON Object|recipe's json data|
 
-JSON Scheme
+_JSON Scheme_
 
 |order|name|type|description|
 |-|-|-|-|
 |1|burnTime|int|generating duration [ticks]|
 |2|input|JSON Object|input data<br>include Ingredient|
 
-Example
+_Example_
 
 ```JS
 <recipetype:boss_tools:generating>.addJSONRecipe("generating_test_1", {
@@ -158,9 +158,9 @@ Example
 
 ![image](https://user-images.githubusercontent.com/44163945/185736259-17cfaf9e-c9d5-4ec1-9e86-62b639619fb8.png)
 
-#### 2. addRecipe
+### 2. addRecipe
 
-Method Scheme
+_Method Scheme_
 
 |order|name|type|description|
 |-|-|-|-|
@@ -168,7 +168,7 @@ Method Scheme
 |2|burnTime|int|generating duration [ticks]|
 |3|input|IIngredient|input ingredient|
 
-Example
+_Example_
 
 ```JS
 <recipetype:boss_tools:generating>.addRecipe("generating_test_2", 19998, <item:tconstruct:blazing_blood_bucket>);
@@ -179,4 +179,274 @@ Example
 ![image](https://user-images.githubusercontent.com/44163945/185736517-ab1a813f-70fd-4db4-a1a7-d9640b1f955c.png)
 
 ![image](https://user-images.githubusercontent.com/44163945/185736521-d6acd5ab-b40f-4081-8459-7f07d716d950.png)
+
+## 4. Oxygen Loader / Oxygen Bubble Distributor
+
+Uses at: Oxygen Loader, Oxygen Bubble Distributor
+
+**Methods**
+
+### 1. addJSONRecipe
+
+_Method Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|name|String|recipe's name|
+|2|data|JSON Object|recipe's json data|
+
+_JSON Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|oxygen|int|output oxygen amount|
+|2|input|JSON Object|input fluid (name or tag) with amount|
+
+_Example_
+
+```JS
+<recipetype:boss_tools:oxygenloader>.addJSONRecipe("oxygenloader_test_1", {
+	"oxygen": 25,
+	"input": { "name": "minecraft:lava", "amount": 5 }
+});
+
+<recipetype:boss_tools:oxygenbubbledistributor>.addJSONRecipe("oxygenbubbledistributor_test_1", {
+	"oxygen": 20,
+	"input": { "name": "minecraft:lava", "amount": 1 }
+});
+```
+
+_Oxygen Loader_
+
+![image](https://user-images.githubusercontent.com/44163945/185739175-72f49f07-4f5a-4c31-a514-ea2167223d63.png)
+
+_Oyxgen Bubble Distributor_
+
+![image](https://user-images.githubusercontent.com/44163945/185739178-47e48bf0-600a-4041-9577-162d26d6fd78.png)
+
+### 2. addRecipe
+
+_Method Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|name|String|recipe's name|
+|2|oxygenOutput|int|output oxygen amount|
+|3|fluidInput|IFluidStack<br>or CTFluidIngredient<br>or MCTag\<Fluid\><br>or MCTagWithAmount\<Fluid\>|intput fluid ingredient|
+
+_Example_
+
+```JS
+<recipetype:boss_tools:oxygenloader>.addRecipe("oxygenloader_test_2", 100, <tag:fluids:forge:milk> * 5);
+
+<recipetype:boss_tools:oxygenbubbledistributor>.addRecipe("oxygenbubbledistributor_test_2", 80, <tag:fluids:forge:milk>);
+```
+
+_Oxygen Loader_
+
+![image](https://user-images.githubusercontent.com/44163945/185739742-b7e886c3-1b77-4d09-87a2-f76bbb26ef41.png)
+
+_Oxygen Bubble Distributor_
+
+![image](https://user-images.githubusercontent.com/44163945/185739747-3fa6bf24-3845-44b5-918a-d03cfee4fd54.png)
+
+### 3. addRecipePair
+
+this method will add loader/bubble distributor recipes using same input at once
+
+_Method Scheme 1_
+
+defaultly, bubble distributor's oxygen is 4 times of loader<br>
+<recipetype:boss_tools:oxygenloader>, oxygenbubbledistributor both useable
+
+|order|name|type|description|
+|-|-|-|-|
+|1|name|String|recipe's name|
+|2|loaderOxygen|int|oxygen loader's output oxygen amount|
+|3|fluidInput|IFluidStack<br>or CTFluidIngredient<br>or MCTag\<Fluid\><br>or MCTagWithAmount\<Fluid\>|intput fluid ingredient|
+
+_Method Scheme 2_
+
+set each recipe's output amount at once
+
+|order|name|type|description|
+|-|-|-|-|
+|1|name|String|recipe's name|
+|2|loaderOxygen|int|oxygen loader's output oxygen amount|
+|3|bubbleDistributor|int|oxygen bubble distributor's output oxygen amount|
+|4|fluidInput|IFluidStack<br>or CTFluidIngredient<br>or MCTag\<Fluid\><br>or MCTagWithAmount\<Fluid\>|intput fluid ingredient|
+
+_Example_
+
+```JS
+<recipetype:boss_tools:oxygenloader>.addRecipePair("oxygenpair_test_1", 5, <tag:fluids:forge:experience> * 2);
+
+// same with this
+// <recipetype:boss_tools:oxygenbubbledistributor>.addRecipePair("oxygenpair_test_2", 5, 20, <tag:fluids:forge:experience> * 2);
+```
+
+_Oxygen Loader_
+
+![image](https://user-images.githubusercontent.com/44163945/185741014-fab0691b-8297-44e2-9949-4b02c8ecbfef.png)
+
+_Oxygen Bubble Distributor_
+
+![image](https://user-images.githubusercontent.com/44163945/185741020-8dbe9b5d-9152-4bad-a4ea-8b725ed039e6.png)
+
+## 5. NASA Workbenching
+
+Uses at: NASA Workbench
+
+### Rocket Parts
+
+These rocket parts are Space-BossTools's built-in parts
+
+|order|name|with bracket|
+|-|-|-|
+|1|boss_tools:nose|<rocket_part:boss_tools:nose>|
+|2|boss_tools:body|<rocket_part:boss_tools:body>|
+|3|boss_tools:tank|<rocket_part:boss_tools:tank>|
+|4|boss_tools:fin_left|<rocket_part:boss_tools:fin_left>|
+|5|boss_tools:fin_right|<rocket_part:boss_tools:fin_right>|
+|6|boss_tools:engine|<rocket_part:boss_tools:engine>|
+
+![image](https://user-images.githubusercontent.com/44163945/185742045-7acb373c-59f8-49ac-96c4-f6430a5a7d53.png)
+
+Other mods can register own Rocket Part<br>
+But NASA Workbench is use their 6 part only<br>
+Each part's slots are placed left to right, up to down
+
+**Methods**
+
+### 1. addJSONRecipe
+
+_Method Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|name|String|recipe's name|
+|2|data|JSON Object|recipe's json data|
+
+_JSON Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|output|IItemStack|output itemstack|
+|2|input|JSON Object|input data<br>include Part Ingredients|
+
+* RocketParts and Ingredients can skippable
+* See Example
+
+_Part Ingredients JSON Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|key|String|rocket part's resource location|
+|2|value|Array of IItemStack|part ingredients|
+
+_Example_
+
+```JS
+<recipetype:boss_tools:workbenching>.addJSONRecipe("workbenching_test_1", {
+	"output": { "item": "boss_tools:rover" },
+	"input": {
+		"parts": {
+			"boss_tools:nose": [
+				{ "tag": "forge:gems/lapis" }
+			],
+			"boss_tools:body": [
+				{ "tag": "forge:plates/iron" },
+				{ "tag": "forge:plates/iron" },
+				{ "tag": "forge:plates/iron" },
+				{ "tag": "forge:plates/iron" },
+				{ "tag": "forge:plates/iron" },
+				{ "tag": "forge:plates/iron" }
+			],
+			"boss_tools:tank": [
+				{ "item": "minecraft:bucket" },
+				{ "item": "minecraft:bucket" }
+			],
+			"boss_tools:fin_left": [
+				{ "item": "boss_tools:wheel" },
+				{ "item": "boss_tools:wheel" }
+			],
+			"boss_tools:fin_right": [
+				{ "item": "boss_tools:wheel" },
+				{ "item": "boss_tools:wheel" }
+			],
+			"boss_tools:engine": [
+				{ "item": "minecraft:furnace" }
+			]
+		}
+	}
+});
+```
+
+![image](https://user-images.githubusercontent.com/44163945/185741791-65007b95-297c-43b6-8a47-5170115288d3.png)
+
+_Example 2 (RocketParts and Ingredients skipped)_
+
+```JS
+<recipetype:boss_tools:workbenching>.addJSONRecipe("workbenching_test_2", {
+	"output": { "item": "minecraft:enchanting_table", count: 2 },
+	"input": {
+		"parts": {
+			"boss_tools:nose": [
+				{ "item": "minecraft:book" }
+			],
+			"boss_tools:body": [
+				{ "tag": "forge:obsidian" },
+				{ "tag": "forge:obsidian" },
+				{ "tag": "forge:obsidian" },
+				{ "tag": "forge:obsidian" }
+			],
+			"boss_tools:fin_left": [
+				{ "tag": "forge:gems/diamond" }
+			],
+			"boss_tools:fin_right": [
+				{ "tag": "forge:gems/diamond" }
+			]
+		}
+	}
+});
+```
+
+![image](https://user-images.githubusercontent.com/44163945/185742847-222fc4d2-d386-4c62-abb4-e25a1c4e9fda.png)
+
+### 2. addRecipe
+
+_Method Scheme_
+
+|order|name|type|description|
+|-|-|-|-|
+|1|name|String|recipe's name|
+|2|output|IItemStack|output itemstack|
+|3|input|RocketPart[IIngredient[]]|array of input ingredients with rocket part|
+
+_Example 1_
+
+```JS
+<recipetype:boss_tools:workbenching>.addRecipe("workbenching_test_3", <item:minecraft:beetroot_soup>, {
+	<rocket_part:boss_tools:body> : [<item:minecraft:beetroot>, <item:minecraft:beetroot>, <item:minecraft:beetroot>, <item:minecraft:beetroot>, <item:minecraft:beetroot>, <item:minecraft:beetroot>],
+	<rocket_part:boss_tools:engine>: [<item:minecraft:bowl>]
+});
+```
+
+![image](https://user-images.githubusercontent.com/44163945/185742986-851f1ed9-d695-4e20-9d60-7933e2b9121c.png)
+
+_Example 2_
+
+```JS
+
+<recipetype:boss_tools:workbenching>.addRecipe("workbenching_test_4", <item:boss_tools:rocket_t1>, {
+	<rocket_part:boss_tools:nose> : [<tag:items:forge:gems/diamond>],
+	<rocket_part:boss_tools:body> : [<item:minecraft:potato>, <item:minecraft:potato>, <item:minecraft:potato>, <item:minecraft:potato>, <item:minecraft:potato>, <item:minecraft:potato>],
+	<rocket_part:boss_tools:tank> : [<item:minecraft:baked_potato>, <item:minecraft:baked_potato>],
+	<rocket_part:boss_tools:fin_left> : [<item:boss_tools:rocket_fin>],
+	<rocket_part:boss_tools:fin_right>: [<item:boss_tools:rocket_fin>],
+	<rocket_part:boss_tools:engine> : [<item:minecraft:furnace>]
+});
+```
+
+![image](https://user-images.githubusercontent.com/44163945/185742990-07948fa7-5043-493f-9aa7-c63a3b48cdaa.png)
 
