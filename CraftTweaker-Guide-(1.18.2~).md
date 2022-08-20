@@ -7,8 +7,8 @@
 
 # Recipe Type List
 
-1. [[Rolling\|CraftTweaker-Guide-(1.18.2)#1-rolling]]
-2. [[Extruding\|CraftTweaker-Guide-(1.18.2)#2-extruding]]
+1. [[Rolling\|CraftTweaker-Guide-(1.18.2~)#1-rolling]]
+2. [[Extruding\|CraftTweaker-Guide-(1.18.2~)#2-extruding]]
 
 # Recipe Type Description
 
@@ -70,7 +70,7 @@ _Example_
 
 ![image](https://user-images.githubusercontent.com/44163945/185756255-661394a6-06ba-4781-b3c0-4ae8f4a06ecc.png)
 
-## 9. Extruding
+## 2. Extruding
 
 Uses at: Advanced Compressor(Extruding Mode)
 
