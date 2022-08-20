@@ -537,7 +537,7 @@ _Method Scheme_
 
 |order|name|type|description|
 |-|-|-|-|
-|1|job|String or profession|alien job (a.k.a Profession)|
+|1|job|String or Profession|alien job (a.k.a Profession)|
 
 _Example_
 
@@ -555,7 +555,7 @@ _Method Scheme_
 
 |order|name|type|description|
 |-|-|-|-|
-|1|job|String or profession|alien job (a.k.a Profession)|
+|1|job|String or Profession|alien job (a.k.a Profession)|
 |2|level|int|removing level|
 
 _Example_
