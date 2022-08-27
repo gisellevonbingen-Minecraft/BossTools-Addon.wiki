@@ -644,7 +644,7 @@ _Method Scheme_
 
 _JSON Scheme_
 
-Pls, see this document https://github.com/gisellevonbingen/Minecraft-BossTools-Addon/wiki/Alien-Trade-Recipes
+Pls, see this document https://github.com/gisellevonbingen/Minecraft-BossTools-Addon/wiki/Alien-Trade-Recipes-(1.16.5)
 
 _Example_
 
