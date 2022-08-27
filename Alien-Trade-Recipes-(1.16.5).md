@@ -223,8 +223,8 @@ _Precondition_
 _Scenario_
 
 1. 'COST' is 2 (from emeraldx2)
-1. Add 19 to 'COST' (from 19 * 1, level * costBaseLevelMultiplier)
-1. Add random value in additional cost range<br>0 ~ 29(10 + 19, exclusive)
+1. Add 19 to 'COST' (from 19 * 1, level * costBaseLevelMultiplier)<br>'COST' be 21 in this step
+1. Add random value in additional cost range<br>it range's max values is 'costRangeBase + (level * costRangeLevelMuliplier)'<br>so will be 0 ~ 29(10 + 1 * 19, exclusive)
 1. 'COST' is in range 21 ~ 50(exclusive)
 1. Finally, trade itemstack will be like below
 
