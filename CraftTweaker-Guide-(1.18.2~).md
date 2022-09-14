@@ -33,7 +33,7 @@ _Json Scheme_
 |-|-|-|-|
 |1|output|IItemStack|output itemstack|
 |2|input|IIngredient|input ingredient|
-|3|cookTime|int|processing duration [ticks]|
+|3|cookTime|int|processing duration [ticks]<br>if empty, will be 200|
 
 _Example_
 
@@ -91,7 +91,7 @@ _Json Scheme_
 |-|-|-|-|
 |1|output|IItemStack|output itemstack|
 |2|input|IIngredient|input ingredient|
-|3|cookTime|int|processing duration [ticks]|
+|3|cookTime|int|processing duration [ticks]<br>if empty, will be 50|
 
 _Example_
 
